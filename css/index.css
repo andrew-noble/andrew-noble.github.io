@@ -137,3 +137,24 @@ hr {
   flex-shrink: 0;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
+
+.home-quote {
+  margin: 1.5rem 0 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid #ddd;
+  color: #555;
+  font-style: italic;
+}
+
+.home-quote p {
+  margin: 0 0 0.5rem;
+}
+
+.home-quote cite {
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.home-quote cite::before {
+  content: "— ";
+}
